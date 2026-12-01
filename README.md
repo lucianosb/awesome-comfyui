@@ -22,6 +22,7 @@ _The ComfyUI Mascot_
 
 ## Custom Nodes and Plugins
 
+- [ComfyUI AssetFeed](https://github.com/assetfeed/comfyui-assetfeed): nodes for AssetFeed OCR (image to text) and AI text check
 - [ComfyUI Manager](https://github.com/ltdrdata/ComfyUI-Manager)
 - [ComfyUI Updater](https://github.com/andreszs/comfyui-updater)
 - [WASasquatch Plugins](https://github.com/WASasquatch/comfyui-plugins)
