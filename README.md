@@ -62,6 +62,7 @@ _The ComfyUI Mascot_
 - [Seedance 2.5 (HaryAI)](https://github.com/sunsiyuan/seedance-comfyui): Seedance 2.5 and 2.5 Flash video generation (text to video, first and last frame, reference images, sound)
 - [ComfyUI-WaveSpeed](https://github.com/WaveSpeedAI/wavespeed-comfyui)
 - [Treza](https://github.com/treza-labs/treza-comfyui): Veo 3.1, Kling, Seedance and other video and image models as nodes, rendered on Treza's servers (no local GPU), each render priced first with a max cost you set
+- [Wiro AI](https://github.com/wiroai/Wiro-ComfyUI): nodes for 1,000+ image, video, audio, 3D and LLM models from the Wiro AI catalog (text to image, image edit, upscale, background removal, video, lipsync, speech, music, transcription), run on Wiro's servers (no local GPU) with an API key, with native IMAGE, VIDEO and AUDIO outputs and each node's price shown on its title bar
 
 ## Workflows
 
