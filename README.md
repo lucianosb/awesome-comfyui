@@ -62,6 +62,7 @@ _The ComfyUI Mascot_
 - [Seedance 2.5 (HaryAI)](https://github.com/sunsiyuan/seedance-comfyui): Seedance 2.5 and 2.5 Flash video generation (text to video, first and last frame, reference images, sound)
 - [ComfyUI-WaveSpeed](https://github.com/WaveSpeedAI/wavespeed-comfyui)
 - [Treza](https://github.com/treza-labs/treza-comfyui): Veo 3.1, Kling, Seedance and other video and image models as nodes, rendered on Treza's servers (no local GPU), each render priced first with a max cost you set
+- [ComfyUI-HappyWan](https://github.com/apimodels/ComfyUI-HappyWan): zero-dependency ComfyUI nodes for Alibaba HappyWan (Wan 4.0) 2–45s native-audio video, Last-Frame-Only reveals, 70-asset reference binding, and 1080P video editing
 
 ## Workflows
 
