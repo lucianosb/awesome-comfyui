@@ -13,6 +13,7 @@ _The ComfyUI Mascot_
 - [ComfyUI Blog](https://comfyanonymous.github.io/ComfyUI_Blog/): to follow the latest updates
 - [Tutorial](https://comfyanonymous.github.io/ComfyUI_tutorial_vn/): tutorial in visual novel style
 - [Comfy Models](https://huggingface.co/comfyanonymous): models by comfyanonymous to use in ComfyUI
+- [vflow.live Open-Source Video Tools](https://vflow.live/tools/): Curated directory of 135 active open-source AI video tools & ComfyUI workflows/nodes (500+ stars, updated within 6 months) with license and API-key requirement labels
 
 ## ComfyUI Google Colab Notebooks
 
