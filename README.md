@@ -65,6 +65,7 @@ _The ComfyUI Mascot_
 - [Treza](https://github.com/treza-labs/treza-comfyui): Veo 3.1, Kling, Seedance and other video and image models as nodes, rendered on Treza's servers (no local GPU), each render priced first with a max cost you set
 - [Comic Lettering](https://github.com/KazeKaze93/sd-comic-lettering): Fills the speech bubbles in generated images with your text, adds captions and sound effects, with a visual editor
 - [Style Grid](https://github.com/KazeKaze93/sd-comfyui-style-organizer): Browse and apply prompt styles from a searchable visual card grid
+- [Wiro AI](https://github.com/wiroai/Wiro-ComfyUI): nodes for 1,000+ image, video, audio, 3D and LLM models from the Wiro AI catalog (text to image, image edit, upscale, background removal, video, lipsync, speech, music, transcription), run on Wiro's servers (no local GPU) with an API key, with native IMAGE, VIDEO and AUDIO outputs and each node's price shown on its title bar
 
 ## Workflows
 
