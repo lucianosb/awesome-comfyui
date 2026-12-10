@@ -62,6 +62,8 @@ _The ComfyUI Mascot_
 - [Seedance 2.5 (HaryAI)](https://github.com/sunsiyuan/seedance-comfyui): Seedance 2.5 and 2.5 Flash video generation (text to video, first and last frame, reference images, sound)
 - [ComfyUI-WaveSpeed](https://github.com/WaveSpeedAI/wavespeed-comfyui)
 - [Treza](https://github.com/treza-labs/treza-comfyui): Veo 3.1, Kling, Seedance and other video and image models as nodes, rendered on Treza's servers (no local GPU), each render priced first with a max cost you set
+- [Comic Lettering](https://github.com/KazeKaze93/sd-comic-lettering): Fills the speech bubbles in generated images with your text, adds captions and sound effects, with a visual editor
+- [Style Grid](https://github.com/KazeKaze93/sd-comfyui-style-organizer): Browse and apply prompt styles from a searchable visual card grid
 
 ## Workflows
 
