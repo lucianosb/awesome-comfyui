@@ -66,6 +66,7 @@ _The ComfyUI Mascot_
 - [Comic Lettering](https://github.com/KazeKaze93/sd-comic-lettering): Fills the speech bubbles in generated images with your text, adds captions and sound effects, with a visual editor
 - [Style Grid](https://github.com/KazeKaze93/sd-comfyui-style-organizer): Browse and apply prompt styles from a searchable visual card grid
 - [Wiro AI](https://github.com/wiroai/Wiro-ComfyUI): nodes for 1,000+ image, video, audio, 3D and LLM models from the Wiro AI catalog (text to image, image edit, upscale, background removal, video, lipsync, speech, music, transcription), run on Wiro's servers (no local GPU) with an API key, with native IMAGE, VIDEO and AUDIO outputs and each node's price shown on its title bar
+- [ComfyUI-HappyWan](https://github.com/apimodels/ComfyUI-HappyWan): zero-dependency ComfyUI nodes for Alibaba HappyWan (Wan 4.0) 2–45s native-audio video, Last-Frame-Only reveals, 70-asset reference binding, and 1080P video editing
 
 ## Workflows
 
