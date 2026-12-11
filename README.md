@@ -91,6 +91,7 @@ _The ComfyUI Mascot_
   settings each one loads, and what each one produces
 
 - [InferCalc](https://infercalc.com): Free VRAM, KV cache, and inference cost calculator for local LLMs (Llama, DeepSeek, Qwen) and ComfyUI workflows.
+-  [willitrun](https://potionxyz.github.io/willitrun/): Free, open-source VRAM, speed and rental-cost calculator for image and video models (FLUX.2, Wan 2.2, LTX-2.3, HunyuanVideo) that counts text encoders, the VAE, resolution and frame count, and ComfyUI's text-encoder unloading
 
 ## Projects using ComfyUI
 
