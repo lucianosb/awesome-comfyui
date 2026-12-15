@@ -91,6 +91,7 @@ _The ComfyUI Mascot_
   settings each one loads, and what each one produces
 
 - [InferCalc](https://infercalc.com): Free VRAM, KV cache, and inference cost calculator for local LLMs (Llama, DeepSeek, Qwen) and ComfyUI workflows.
+- [FramesField ComfyUI API Graphs & VRAM Fit Checker](https://github.com/imtiazrayhan/framesfield-library/tree/main/comfyui): Verified Apache 2.0 and open-weight ComfyUI API JSON workflows (Wan 2.2 I2V, LTX-2, FLUX) with guaranteed terminal output nodes, paired with a free browser-local [GPU & VRAM Fit Checker](https://framesfield.com/tools/vram-calculator).
 
 ## Projects using ComfyUI
 
