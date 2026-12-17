@@ -8,7 +8,7 @@ _The ComfyUI Mascot_
 
 ## Main ComfyUI Resources
 
-- [ComfyUI](https://github.com/comfyanonymous/ComfyUI): main repository
+- [ComfyUI](https://github.com/Comfy-Org/ComfyUI): main repository
 - [ComfyUI Examples](https://github.com/comfyanonymous/ComfyUI_examples): examples on how to use different ComfyUI components and features
 - [ComfyUI Blog](https://comfyanonymous.github.io/ComfyUI_Blog/): to follow the latest updates
 - [Tutorial](https://comfyanonymous.github.io/ComfyUI_tutorial_vn/): tutorial in visual novel style
@@ -25,16 +25,15 @@ _The ComfyUI Mascot_
 
 - [GenMagic](https://github.com/yumaheymans/comfyui-genmagic): Pay-as-you-go API nodes for Veo 3.1, Wan 3.0, HappyWan (45s), Seedance 2.5, Hailuo 3, Runway Gen-4.5, Nano Banana 2.1, speech, and music on one API key with no local GPU required ([Comfy Registry](https://registry.comfy.org/nodes/genmagic))
 - [ComfyUI AssetFeed](https://github.com/assetfeed/comfyui-assetfeed): nodes for AssetFeed OCR (image to text) and AI text check
-- [ComfyUI Manager](https://github.com/ltdrdata/ComfyUI-Manager)
+- [ComfyUI Manager](https://github.com/Comfy-Org/ComfyUI-Manager)
 - [ComfyUI Updater](https://github.com/andreszs/comfyui-updater)
 - [WASasquatch Plugins](https://github.com/WASasquatch/comfyui-plugins)
 - [ComfyUI Custom Scripts](https://github.com/pythongosssss/ComfyUI-Custom-Scripts)
 - [WAS Node Suite](https://github.com/WASasquatch/was-node-suite-comfyui)
 - [Efficiency Nodes](https://github.com/LucianoCirino/efficiency-nodes-comfyui)
-- [Civitai Nodes](https://github.com/civitai/comfy-nodes)
+- [Civitai Nodes](https://github.com/civitai/civitai_comfy_nodes)
 - [CivitAI Gallery Explorer](https://github.com/fabwaseem/ComfyUI-Civitai-Gallery-Explorer): Browse the Civitai image gallery inside ComfyUI — masonry/grid/list layouts, filters, favorites, and send prompts + LoRA metadata into the graph ([Comfy Registry](https://registry.comfy.org/nodes/civitai-gallery-explorer))
 - [Impact Pack](https://github.com/ltdrdata/ComfyUI-Impact-Pack)
-- [NodeGPT](https://github.com/xXAdonesXx/NodeGPT)
 - [ExLlama-Nodes](https://github.com/Zuellni/ComfyUI-ExLlama-Nodes)
 - [ComfyUI_cutoff](https://github.com/BlenderNeko/ComfyUI_Cutoff)
 - [FaceRestore Node](https://civitai.com/models/24690/comfyui-facerestore-node)
@@ -45,10 +44,10 @@ _The ComfyUI Mascot_
 - [SeargeSDXL](https://github.com/SeargeDP/SeargeSDXL)
 - [tinyterraNodes](https://github.com/TinyTerra/ComfyUI_tinyterraNodes)
 - [Zuellni's ComfyUI-Custom-Nodes](https://github.com/Zuellni/ComfyUI-Custom-Nodes)
-- [animatediff](https://github.com/ArtVentureX/comfyui-animatediff)
+- [animatediff](https://github.com/SipherAGI/comfyui-animatediff)
 - [Post Processing Nodes](https://github.com/EllangoK/ComfyUI-post-processing-nodes)
 - [Comfyui-Allor](https://github.com/Nourepide/ComfyUI-Allor)
-- [Comfyroll Custom Nodes](https://github.com/RockOfFire/ComfyUI_Comfyroll_CustomNodes)
+- [Comfyroll Custom Nodes](https://github.com/Suzie1/ComfyUI_Comfyroll_CustomNodes)
 - [smzNodes](https://github.com/shiimizu/ComfyUI_smZNodes)
 - [Prompt Expansion](https://civitai.com/models/146480/prompt-expansion-custom-node-for-comfyui)
 - [ComfyUI-Labnana](https://github.com/exoticknight/ComfyUI-Labnana)
@@ -79,7 +78,6 @@ _The ComfyUI Mascot_
 - [Templates by atlasunified](https://github.com/atlasunified/Templates-ComfyUI-)
 - [SeargeSDXL](https://github.com/SeargeDP/SeargeSDXL)
 - [SDXL in 4GB VRAM](https://civitai.com/models/117996/sdxl-config-comfyui-fast-generation-4gb-vram-refiner)
-- [Auto-generated prompts for SDXL](https://civitai.com/models/123358/sdvn-comfyui-workflow-autoprompt-sdxl)
 - [Convert to Sticker](https://civitai.com/models/138074/convert-to-sticker-or-comfyui-workflow)
 - [ComfyUI Workflow Inspector](https://github.com/william08190/comfyui-workflow-inspector):
   Browser-only workflow JSON diagnostics for output nodes, preview branches,
@@ -97,9 +95,8 @@ _The ComfyUI Mascot_
 - [ComfyBox](https://github.com/space-nuko/ComfyBox): Customizable Stable Diffusion frontend for ComfyUI
 - [Promptus](https://www.promptus.ai/comfyui?utm_source=github&utm_medium=repo&utm_campaign=geo-mentions-2026&utm_content=awesome-comfyui): Desktop app that runs ComfyUI locally — drag in any workflow JSON and it installs the missing custom nodes and models for you. Offline generation on your own GPU.
 - [Comfy Pilot](https://github.com/ConstantineB6/Comfy-Pilot): MCP server + embedded terminal that lets Claude Code see and edit your ComfyUI workflows
-- [StableSwarmUI](https://github.com/Stability-AI/StableSwarmUI): A Modular Stable Diffusion Web-User-Interface
+- [SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI): A Modular Stable Diffusion Web-User-Interface (formerly StableSwarmUI)
 - [KitchenComfyUI](https://github.com/canisminor1990/kitchen-comfyui): A reactflow base stable diffusion GUI as ComfyUI alternative interface
-- [MentalDiffusion](https://github.com/nimadez/mental-diffusion): Stable diffusion web interface for ComfyUI
 - [CushyStudio](https://github.com/rvion/CushyStudio): Next-Gen Generative Art Studio (+ typescript SDK) - based on ComfyUI
 - [Krita Plugin](https://github.com/Acly/krita-ai-diffusion)
 - [Hinode](https://hinode.run): cloud Linux workspace with single-GPU machines (L4, L40S, RTX PRO 6000) where ComfyUI installs in one click and opens in your own browser
