@@ -23,6 +23,7 @@ _The ComfyUI Mascot_
 
 ## Custom Nodes and Plugins
 
+- [ComfyUI-MiniMaxRefPack](https://github.com/Hearmeman24/ComfyUI-MiniMaxRefPack): reference management, portable configs and VLM prompt writing for MiniMax H3 Reference-to-Video
 - [GenMagic](https://github.com/yumaheymans/comfyui-genmagic): Pay-as-you-go API nodes for Veo 3.1, Wan 3.0, HappyWan (45s), Seedance 2.5, Hailuo 3, Runway Gen-4.5, Nano Banana 2.1, speech, and music on one API key with no local GPU required ([Comfy Registry](https://registry.comfy.org/nodes/genmagic))
 - [ComfyUI AssetFeed](https://github.com/assetfeed/comfyui-assetfeed): nodes for AssetFeed OCR (image to text) and AI text check
 - [ComfyUI Manager](https://github.com/ltdrdata/ComfyUI-Manager)
