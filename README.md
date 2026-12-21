@@ -25,6 +25,7 @@ _The ComfyUI Mascot_
 
 - [GenMagic](https://github.com/yumaheymans/comfyui-genmagic): Pay-as-you-go API nodes for Veo 3.1, Wan 3.0, HappyWan (45s), Seedance 2.5, Hailuo 3, Runway Gen-4.5, Nano Banana 2.1, speech, and music on one API key with no local GPU required ([Comfy Registry](https://registry.comfy.org/nodes/genmagic))
 - [ComfyUI AssetFeed](https://github.com/assetfeed/comfyui-assetfeed): nodes for AssetFeed OCR (image to text) and AI text check
+- [ComfyUI-XAPIKEY](https://github.com/thieuhoangviet/ComfyUI-XAPIKEY): Unified LLM prompt enhancer, native 4K image generation, and XVoice Studio TTS nodes with live catalog sync and pay-as-you-go pricing
 - [ComfyUI Manager](https://github.com/ltdrdata/ComfyUI-Manager)
 - [ComfyUI Updater](https://github.com/andreszs/comfyui-updater)
 - [WASasquatch Plugins](https://github.com/WASasquatch/comfyui-plugins)
