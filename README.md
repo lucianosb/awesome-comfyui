@@ -125,6 +125,7 @@ _The ComfyUI Mascot_
 - [Marea](https://github.com/indecenti/marea): Windows tool that frees disk space used by ComfyUI models without deleting them (files with a verified source become 0-byte placeholders and come back, SHA-256 checked, when ComfyUI loads them), with a model inventory and a safety check for .ckpt and .pt files
 - [Colab Tools](https://github.com/LJMStark/Colab-Tools): MIT-licensed macOS and Windows desktop app for Google Colab, using `google-colab-cli` to run MiniMax H3 in ComfyUI with GPU queue fallback and automatic idle shutdown
 - [Filmworkbench](https://github.com/martinsommer3-oss/Filmworkbench): agent-driven multi-scene short films with dialogue using MiniMax H3 in ComfyUI, rendered locally and refined up to 4K.
+- [open-koma](https://github.com/jjjjjjjjnnjnn/open-koma): Apache-2.0 offline-testable video director harness compiling one-line briefs into `UnetLoaderGGUFDynamicVRAM` ComfyUI graphs, 3-stage 8 GB offload plans, `1.3-2.2s <|cutoff|>` sub-shots, and `Real-CUGAN`/`SeedVR2` 4K upscaling workflows (zero weights bundled).
 
 ## License
 
