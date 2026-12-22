@@ -76,6 +76,7 @@ _The ComfyUI Mascot_
 - [YouML](https://youml.com): Share ComfyUI workflows and convert them into interactive apps
 - [Openart Workflows Gallery](https://openart.ai/workflows/dev)
 - [Comfyworkflows](https://comfyworkflows.com/)
+- [HearmemanAI](https://hearmemanai.com/comfyui-workflows/): Free ComfyUI workflows and Runpod templates for Wan 2.2, Qwen Image, MiniMax H3 and LTX 2.5.
 - [Wyrde Workflows](https://github.com/wyrde/wyrde-comfyui-workflows)
 - [Templates by atlasunified](https://github.com/atlasunified/Templates-ComfyUI-)
 - [SeargeSDXL](https://github.com/SeargeDP/SeargeSDXL)
