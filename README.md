@@ -29,6 +29,7 @@ _The ComfyUI Mascot_
 - [Wan for ComfyUI](https://github.com/AceDataCloud/WanComfyUI): Wan video nodes for submitting one hosted generation task, retrieving it by ID, and loading the completed media. Generation is metered.
 - [ComfyUI AssetFeed](https://github.com/assetfeed/comfyui-assetfeed): nodes for AssetFeed OCR (image to text) and AI text check
 - [ComfyUI Manager](https://github.com/Comfy-Org/ComfyUI-Manager)
+- [ComfyUI-XAPIKEY](https://github.com/thieuhoangviet/ComfyUI-XAPIKEY): Unified LLM prompt enhancer, native 4K image generation, and XVoice Studio TTS nodes with live catalog sync and pay-as-you-go pricing
 - [ComfyUI Updater](https://github.com/andreszs/comfyui-updater)
 - [WASasquatch Plugins](https://github.com/WASasquatch/comfyui-plugins)
 - [ComfyUI Custom Scripts](https://github.com/pythongosssss/ComfyUI-Custom-Scripts)
