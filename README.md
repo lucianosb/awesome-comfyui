@@ -74,6 +74,7 @@ _The ComfyUI Mascot_
 - [ComfyUI-Kling-4-5](https://github.com/apimodels/ComfyUI-Kling-4-5): zero-VRAM ComfyUI nodes (published on Official ComfyUI Registry `comfy node install comfyui-kling-4-5`) for Kuaishou Kling 4.5 3–45s 2D anime sakuga, 52K JSON scripts, and 14-day `draft_task_id` 480p-to-1080p frame-locked promotion
 - [ModelPop AI Multimodal API Nodes](https://github.com/modelpop-ai/comfyui-modelpop): MIT pay-as-you-go ComfyUI nodes (registered in ComfyUI Manager) for ByteDance Seedance 2.6 (4K + Omni-Reference), Kling 4.5 Preview (4–45s 1080P), Sand AI Magi-2, Alibaba HappyWan, MiniMax-H3, Nano Banana 3 (4K), and Midjourney REST on one API key with no local GPU, native Idempotency-Key retries, and automatic $0 refunds on failed renders
 - [comfyless](https://github.com/byvfx/comfyless): Adds a Local/Cloud GPU switch to ComfyUI (L40S, A100, H100 via Modal) with automatic custom-node mirroring, direct Hugging Face/Civitai cloud model downloads, starter packs, partner-node support, and spend tracking.
+- [ComfyUI-APIMODELS](https://github.com/apimodels/ComfyUI-APIMODELS): Zero-VRAM all-in-one ComfyUI custom nodes (MIT, single API key) for 100+ cloud image, video, audio, and 3D models — including Seedance 2.6, Kling 4.5, Muse Video 2, Nano Banana 3, plus 7 native 3D mesh nodes (Hunyuan 3D 3.6/Flash, Tripo H3.5/H3.1/P1/P2, and ByteDance Seed3D 3.0) exporting GLB/OBJ/FBX/USDZ/3MF/STL directly to ComfyUI `output/3d/`
 
 ## Workflows
 
