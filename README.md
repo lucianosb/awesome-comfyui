@@ -134,6 +134,7 @@ _The ComfyUI Mascot_
 - [Colab Tools](https://github.com/LJMStark/Colab-Tools): MIT-licensed macOS and Windows desktop app for Google Colab, using `google-colab-cli` to run MiniMax H3 in ComfyUI with GPU queue fallback and automatic idle shutdown
 - [Filmworkbench](https://github.com/martinsommer3-oss/Filmworkbench): agent-driven multi-scene short films with dialogue using MiniMax H3 in ComfyUI, rendered locally and refined up to 4K.
 - [VRAMCalc](https://vramcalc.edgesites.workers.dev/): Free browser-based VRAM and CUDA OOM calculator for ComfyUI (FLUX.2, Wan 2.2, SDXL, Qwen-Image) and local LLMs, with exact GPU tier checks, quantization sizing, and --lowvram/--novram CLI flag recommendations
+- [open-koma](https://github.com/jjjjjjjjnnjnn/open-koma): Apache-2.0 offline-testable video director harness compiling one-line briefs into `UnetLoaderGGUFDynamicVRAM` ComfyUI graphs, 3-stage 8 GB offload plans, `1.3-2.2s <|cutoff|>` sub-shots, and `Real-CUGAN`/`SeedVR2` 4K upscaling workflows (zero weights bundled).
 
 ## License
 
