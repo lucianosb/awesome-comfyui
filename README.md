@@ -71,6 +71,7 @@ _The ComfyUI Mascot_
 - [Wiro AI](https://github.com/wiroai/Wiro-ComfyUI): nodes for 1,000+ image, video, audio, 3D and LLM models from the Wiro AI catalog (text to image, image edit, upscale, background removal, video, lipsync, speech, music, transcription), run on Wiro's servers (no local GPU) with an API key, with native IMAGE, VIDEO and AUDIO outputs and each node's price shown on its title bar
 - [ComfyUI-HappyWan](https://github.com/apimodels/ComfyUI-HappyWan): zero-dependency ComfyUI nodes for Alibaba HappyWan (Wan 4.0) 2–45s native-audio video, Last-Frame-Only reveals, 70-asset reference binding, and 1080P video editing
 - [ComfyUI-Kling-4-5](https://github.com/apimodels/ComfyUI-Kling-4-5): zero-VRAM ComfyUI nodes (published on Official ComfyUI Registry `comfy node install comfyui-kling-4-5`) for Kuaishou Kling 4.5 3–45s 2D anime sakuga, 52K JSON scripts, and 14-day `draft_task_id` 480p-to-1080p frame-locked promotion
+- [ModelPop AI Multimodal API Nodes](https://github.com/modelpop-ai/comfyui-modelpop): MIT pay-as-you-go ComfyUI nodes (registered in ComfyUI Manager) for ByteDance Seedance 2.6 (4K + Omni-Reference), Kling 4.5 Preview (4–45s 1080P), Sand AI Magi-2, Alibaba HappyWan, MiniMax-H3, Nano Banana 3 (4K), and Midjourney REST on one API key with no local GPU, native Idempotency-Key retries, and automatic $0 refunds on failed renders
 
 ## Workflows
 
