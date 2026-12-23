@@ -47,6 +47,8 @@
 - [Marea](https://github.com/indecenti/marea) - Windows utility that replaces verified ComfyUI model files with 0-byte placeholders and restores them with SHA-256 verification on load, with `.ckpt`/`.pt` safety checks.
 - [open-koma](https://github.com/jjjjjjjjnnjnn/open-koma) - Apache-2.0 offline-testable video director harness compiling one-line briefs into `UnetLoaderGGUFDynamicVRAM` ComfyUI graphs, 3-stage 8GB offload plans, `1.3-2.2s <|cutoff|>` sub-shots, and `Real-CUGAN`/`SeedVR2` 4K upscaling workflows.
 
+- [comfy-checkup](https://github.com/zhangyuanyang3217/comfy-checkup) - Read-only CLI that turns a ComfyUI workflow JSON or metadata PNG into a shareable dependency manifest of required node packs and models, runnable via `npx comfy-checkup`.
+
 ## Contributing
 
 Contributions are welcome! Read the [contribution guidelines](contributing.md) first.
