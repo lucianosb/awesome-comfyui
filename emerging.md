@@ -29,6 +29,7 @@
 - [ComfyUI-Kling-4-5](https://github.com/apimodels/ComfyUI-Kling-4-5) - Zero-VRAM nodes (published on the Official ComfyUI Registry via `comfy node install comfyui-kling-4-5`) for Kuaishou Kling 4.5 3–45s 2D anime sakuga, 52K JSON scripts, and 14-day `draft_task_id` 480p-to-1080p frame-locked promotion. (Paid)
 - [ModelPop AI Multimodal API Nodes](https://github.com/modelpop-ai/comfyui-modelpop) - MIT pay-as-you-go nodes (registered in ComfyUI Manager) for ByteDance Seedance 2.6, Kling 4.5 Preview, Sand AI Magi-2, Alibaba HappyWan, MiniMax-H3, Nano Banana 3, and Midjourney REST with `Idempotency-Key` retries. (Paid)
 - [comfyless](https://github.com/byvfx/comfyless) - Adds a Local/Cloud GPU switch to ComfyUI (L40S, A100, H100 via Modal) with automatic custom-node mirroring, direct Hugging Face/Civitai cloud model downloads, starter packs, partner-node support, and spend tracking. (Freemium)
+- [QR Code & Barcode Scanner](https://github.com/qrcode-ai-com/qrcode-barcode-scanner-comfyui) - Node that reads every QR code and barcode in an image on the local machine, and says whether an expected text is among them.
 
 ## Workflows
 
