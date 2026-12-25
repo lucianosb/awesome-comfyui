@@ -95,6 +95,7 @@
 - [CloudGPU](https://cloudgpu.app/rent-gpu-for-comfyui) - On-demand GPU rentals (such as RTX 5090) with a ComfyUI template, root SSH, JupyterLab, and a public HTTPS endpoint for the ComfyUI API. (Paid)
 - [LoRA Dataset Studio](https://github.com/perfectgf/lora-dataset-studio) - Dataset curation, captioning, and LoRA training workbench using ComfyUI for generation and checkpoint comparison. (Freemium)
 - [Apidly](https://apidly.com/docs/tutorial-generate-images) - AI developer platform with a ready-made browser-accessible ComfyUI template. (Paid)
+- [Runcrate](https://www.runcrate.ai/compute/comfyui) - AI cloud for running ComfyUI on on-demand NVIDIA GPUs (RTX 5090, L40S, RTX PRO 6000) with workspace-authenticated HTTPS on port 8188, persistent /workspace volumes, full-environment pause and resume, and $0 egress. (Paid)
 - [Colab Tools](https://github.com/LJMStark/Colab-Tools) - MIT-licensed macOS and Windows desktop app for Google Colab that uses `google-colab-cli` to run MiniMax H3 in ComfyUI with GPU queue fallback and automatic idle shutdown.
 - [Filmworkbench](https://github.com/martinsommer3-oss/Filmworkbench) - Agent-driven multi-scene short film pipeline using MiniMax H3 in ComfyUI, rendered locally and refined up to 4K.
 
