@@ -71,6 +71,7 @@
 - [SDXL in 4GB VRAM](https://civitai.com/models/117996/sdxl-config-comfyui-fast-generation-4gb-vram-refiner) - Fast SDXL 1.0 base and refiner workflow tuned for 4GB VRAM GPUs.
 - [Convert to Sticker](https://civitai.com/models/138074/convert-to-sticker-or-comfyui-workflow) - Workflow that extracts the main subject onto a transparent background with a sticker border.
 - [MOSS-Image ComfyUI Guide](https://mossimage.dev/blog/moss-image-comfyui-guide) - Walkthrough of the four official MOSS-Image workflow templates, the model files and sampler settings each loads, and their outputs.
+- [API429 Nano Banana ComfyUI Guide](https://api429.com/en/nano-banana-api#comfyui) - ComfyUI workflow template and setup guide for generating images with Nano Banana 2 and Nano Banana 3 over an OpenAI-compatible HTTP API without local GPU VRAM. (Paid)
 
 ## Projects Using ComfyUI
 
