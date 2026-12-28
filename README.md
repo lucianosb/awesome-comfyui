@@ -107,6 +107,7 @@
 - [willitrun](https://narphaaa.github.io/willitrun/) - Open-source VRAM, speed, and rental-cost calculator for image and video models (FLUX.2, Wan 2.2, LTX-2.3, HunyuanVideo) accounting for text encoders, VAE, resolution, frame count, and ComfyUI offloading.
 - [FLUX.2 styles compared](https://stablediffusion.fr/flux2-styles) - 93 art styles rendered with FLUX.2 \[klein] 4B in ComfyUI across six identical scenes and seeds (564 images with copyable style sentences).
 - [VRAMCalc](https://vramcalc.edgesites.workers.dev/) - Browser-based VRAM and CUDA OOM calculator for ComfyUI (FLUX.2, Wan 2.2, SDXL, Qwen-Image) and local LLMs, with GPU tier checks, quantization sizing, and `--lowvram`/`--novram` flag recommendations.
+- [FastGPU ComfyUI Cost Calculator](https://fastgpu.co/comfyui-video-lora-cost-calculator) - Live cloud GPU cost calculator for ComfyUI video (Wan 2.2, LTX 2.5, HunyuanVideo 1.5), image (Z-Image Turbo, FLUX.1), and AI Toolkit LoRA runs, backed by open timings across nine GPUs.
 
 ## Contributing
 
