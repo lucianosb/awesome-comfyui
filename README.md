@@ -57,6 +57,7 @@
 - [Numonic Workflow Recovery](https://github.com/numonic-labs/comfyui-workflow-recovery) - Recover prompts, models, LoRAs, and custom nodes from ComfyUI PNGs offline. (Freemium)
 - [PerfectLab Studio](https://github.com/perfectmodelslab/ComfyUI-PerfectLab) - Single-node photoshoot prompt builder with photo-previewed presets.
 - [ComfyUI-WaveSpeed](https://github.com/WaveSpeedAI/wavespeed-comfyui) - Nodes for running hosted image and video models via WaveSpeedAI. (Paid)
+- [ComfyUI-GikyAPI](https://github.com/GikyAPI/comfyui-gikyapi): Cloud nodes for 55+ AI image, video, music, and 3D models (Seedance 2.5, Kling 4.0, Veo 3.1, Sora 2, Wan 3.0, Nano Banana 3, Seedream 5, Midjourney, Suno) via one pay-as-you-go Giky API key; failed runs are not billed.
 - [Style Grid](https://github.com/KazeKaze93/sd-comfyui-style-organizer) - Browse and apply prompt styles from a searchable visual card grid.
 
 ## Workflows
