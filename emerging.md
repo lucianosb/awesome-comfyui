@@ -46,6 +46,7 @@
 - [Asset Forge](https://github.com/Noamcelermajer/comfyui-text-to-3d-mcp) - MCP server and agent skill that generates low-poly 3D game assets (`.glb`, PBR textures) through ComfyUI with mesh checks and preview renders.
 - [Marea](https://github.com/indecenti/marea) - Windows utility that replaces verified ComfyUI model files with 0-byte placeholders and restores them with SHA-256 verification on load, with `.ckpt`/`.pt` safety checks.
 - [open-koma](https://github.com/jjjjjjjjnnjnn/open-koma) - Apache-2.0 offline-testable video director harness compiling one-line briefs into `UnetLoaderGGUFDynamicVRAM` ComfyUI graphs, 3-stage 8GB offload plans, `1.3-2.2s <|cutoff|>` sub-shots, and `Real-CUGAN`/`SeedVR2` 4K upscaling workflows.
+- [ShotCache](https://github.com/42potatohead/shotcache) - Incremental build tool that imports ComfyUI API workflows, caches shot outputs, and resumes interrupted generation.
 
 ## Contributing
 
