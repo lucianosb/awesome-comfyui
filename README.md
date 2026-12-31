@@ -58,6 +58,7 @@
 - [PerfectLab Studio](https://github.com/perfectmodelslab/ComfyUI-PerfectLab) - Single-node photoshoot prompt builder with photo-previewed presets.
 - [ComfyUI-WaveSpeed](https://github.com/WaveSpeedAI/wavespeed-comfyui) - Nodes for running hosted image and video models via WaveSpeedAI. (Paid)
 - [Style Grid](https://github.com/KazeKaze93/sd-comfyui-style-organizer) - Browse and apply prompt styles from a searchable visual card grid.
+- [ComfyUI SOLRICKS](https://github.com/SOLRICKS/comfyui-solricks) - Custom nodes for GPU inference optimization, video upscaling, HDR10 enhancement, and video post-processing.
 
 ## Workflows
 
