@@ -97,6 +97,7 @@
 - [Apidly](https://apidly.com/docs/tutorial-generate-images) - AI developer platform with a ready-made browser-accessible ComfyUI template. (Paid)
 - [Colab Tools](https://github.com/LJMStark/Colab-Tools) - MIT-licensed macOS and Windows desktop app for Google Colab that uses `google-colab-cli` to run MiniMax H3 in ComfyUI with GPU queue fallback and automatic idle shutdown.
 - [Filmworkbench](https://github.com/martinsommer3-oss/Filmworkbench) - Agent-driven multi-scene short film pipeline using MiniMax H3 in ComfyUI, rendered locally and refined up to 4K.
+- [Meshive](https://docs.meshive.ai/getting-started/quick-deploy-comfyui/) - Cloud GPU pods (RTX 5090, RTX PRO 5000, and RTX PRO 6000) billed by the minute, with ComfyUI and model sets such as Wan 2.2 and LTX 2.5 installed at deploy. (Paid)
 
 ## Tools & Directories
 
