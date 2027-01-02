@@ -58,6 +58,7 @@
 - [PerfectLab Studio](https://github.com/perfectmodelslab/ComfyUI-PerfectLab) - Single-node photoshoot prompt builder with photo-previewed presets.
 - [ComfyUI-WaveSpeed](https://github.com/WaveSpeedAI/wavespeed-comfyui) - Nodes for running hosted image and video models via WaveSpeedAI. (Paid)
 - [Style Grid](https://github.com/KazeKaze93/sd-comfyui-style-organizer) - Browse and apply prompt styles from a searchable visual card grid.
+- [ComfyUI-YWave](https://github.com/yuanweizhang94-crypto/ComfyUI-YWave) - Custom nodes for hosted AI video and image generation via YWave Global Studio (Seedance 2.6, HappyWan 45s, MAGI 2.5, Kling 4.5, PixVerse V7, Nano Banana 3, Midjourney v9, Seedream 5.5) with native ComfyUI IMAGE tensor I2V/I2I upload, async progress polling, and balance lookup. (Paid)
 
 ## Workflows
 
