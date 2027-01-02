@@ -32,6 +32,7 @@
 - [ComfyUI-MiniMaxRefPack](https://github.com/Hearmeman24/ComfyUI-MiniMaxRefPack) - Reference management, portable configs, and VLM prompt writing for MiniMax H3 Reference-to-Video.
 - [ComfyUI-LoRAPlotNode](https://github.com/Hearmeman24/ComfyUI-LoRAPlotNode) - Test multiple LoRAs across strength values, with an image saver that overlays the LoRA name and strength.
 - [ComfyUI Manager](https://github.com/Comfy-Org/ComfyUI-Manager) - Extension for installing, updating, and managing custom nodes and models inside ComfyUI.
+- [ComfyUI_Dousha](https://github.com/lang-d/ComfyUI_Dousha): Zero-dependency custom nodes (also in ComfyUI-Manager) for text-to-video, image-to-video (reference/first/last frame), image generation, and live model browsing via the Dousha API (requires `DOUSHA_API_KEY`).
 - [WASasquatch Plugins](https://github.com/WASasquatch/comfyui-plugins) - Collection of extensions, custom nodes, and plugins for ComfyUI.
 - [ComfyUI Custom Scripts](https://github.com/pythongosssss/ComfyUI-Custom-Scripts) - UI enhancements and workflow quality-of-life scripts for ComfyUI.
 - [WAS Node Suite](https://github.com/WASasquatch/was-node-suite-comfyui) - Extensive node pack for image processing, filters, masking, text, logic, and latent operations.
