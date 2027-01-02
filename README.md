@@ -107,6 +107,7 @@
 - [willitrun](https://narphaaa.github.io/willitrun/) - Open-source VRAM, speed, and rental-cost calculator for image and video models (FLUX.2, Wan 2.2, LTX-2.3, HunyuanVideo) accounting for text encoders, VAE, resolution, frame count, and ComfyUI offloading.
 - [FLUX.2 styles compared](https://stablediffusion.fr/flux2-styles) - 93 art styles rendered with FLUX.2 \[klein] 4B in ComfyUI across six identical scenes and seeds (564 images with copyable style sentences).
 - [VRAMCalc](https://vramcalc.edgesites.workers.dev/) - Browser-based VRAM and CUDA OOM calculator for ComfyUI (FLUX.2, Wan 2.2, SDXL, Qwen-Image) and local LLMs, with GPU tier checks, quantization sizing, and `--lowvram`/`--novram` flag recommendations.
+- [PurePixel by SoloFlowOS](https://purepixel.soloflowos.com/en/) - Browser-local Web Worker tool that audits and strips ComfyUI workflow JSON, prompts, EXIF, and C2PA metadata, rebuilding verified IHDR/IDAT/IEND PNGs with zero upload.
 
 ## Contributing
 
